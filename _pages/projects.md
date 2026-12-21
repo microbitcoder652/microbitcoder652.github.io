@@ -1,13 +1,12 @@
 ---
-title: "Projects"
-layout: default
+title: "Featured Projects"
+layout: single
 permalink: /projects/
-author_profile: false
+author_profile: true
 comments: false
+excerpt: "Projects by Arya Sharma, including micro:bit games and gadgets, custom LineageOS builds, a rewards app and a Minecraft server."
+classes: wide
 ---
-
-
-## Featured Projects
 
 <div class="github-gallery">
   <div class="github-card">
