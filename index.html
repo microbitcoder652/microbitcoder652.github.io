@@ -3,14 +3,15 @@ layout: home
 title: "Arya's Coding World"
 permalink: /
 author_profile: false
-comments: true
+comments: false
+excerpt: "Arya's Coding World is a personal site with micro:bit projects, coding experiments and creative tech adventures."
 ---
 
 <p>Welcome to Arya's Coding World!<br>
 Check out my micro:bit projects and coding adventures.</p>
 
-<button id="start-terminal">Start Ubuntu Simulation</button>
+<button type="button" id="start-terminal">Start Ubuntu Simulation</button>
 
-<audio id="boot-sound" src="/assets/sounds/bootup.mp3"></audio>
+<audio id="boot-sound" src="{{ '/assets/sounds/bootup.mp3' | relative_url }}" preload="auto"></audio>
 
-<div id="terminal-output" class="terminal-intro"></div>
+<div id="terminal-output" class="terminal-intro" aria-live="polite"></div>
