@@ -5,7 +5,11 @@ layout: default
 
 {{ content }}
 
-<h3 class="archive__subtitle">{{ site.data.ui-text[locale].recent_posts | default: "Recent Posts" }}</h3>
+{% if page.title -%}
+<h1 id="page-title" class="page__title p-name" itemprop="headline">
+  <a href="{{ page.url | absolute_url }}" itemprop="url">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</a>
+</h1>
+{%- endif %}
 
     {% if site.comments.provider and page.comments %}
       {% if jekyll.environment == 'production' %}
@@ -19,4 +23,3 @@ layout: default
     {% endif %}
 
 {% assign posts = site.posts %}
-
