@@ -145,7 +145,7 @@ $text-alignments: left, right, start, end, center, justify;
   display: block;
   margin-inline: auto;
 
-  @include breakpoint($small) {
+  @media (min-width: $small) {
     float: left;
     margin-right: 1em;
   }
@@ -157,7 +157,7 @@ $text-alignments: left, right, start, end, center, justify;
   display: block;
   margin-inline: auto;
 
-  @include breakpoint($small) {
+  @media (min-width: $small) {
     float: right;
     margin-left: 1em;
   }
@@ -173,8 +173,11 @@ $text-alignments: left, right, start, end, center, justify;
 /* file page content container */
 
 .full {
-  @include breakpoint($large) {
-    margin-inline-end: -1 * span(2.5 of 12) !important;
+  @media (min-width: $large) {
+    margin-inline-end: calc(
+      -100% * (2.5 + (2.5 - 1) * 0.25) /
+      (12 + (12 - 1) * 0.25)
+    ) !important;
   }
 }
 
@@ -204,45 +207,13 @@ $text-alignments: left, right, start, end, center, justify;
   }
 
   @each $color, $icons in (
-    $behance-color: ".fa-behance, .fa-behance-square, .fa-square-behance",
-    $bitbucket-color: ".fa-bitbucket",
-    $bluesky-color: ".fa-bluesky, .fa-square-bluesky",
     $discord-color: ".fa-discord",
-    $dribbble-color: ".fa-dribbble, .fa-dribbble-square, .fa-square-dribbble",
-    $facebook-color: ".fa-facebook, .fa-facebook-square, .fa-square-facebook, .fa-facebook-f",
-    $flickr-color: ".fa-flickr",
-    $foursquare-color: ".fa-foursquare",
     $github-color: ".fa-github, .fa-github-alt, .fa-github-square, .fa-square-github",
-    $gitlab-color: ".fa-gitlab",
-    $instagram-color: ".fa-instagram, .fa-square-instagram",
-    $keybase-color: ".fa-keybase",
-    $lastfm-color: ".fa-lastfm, .fa-lastfm-square, .fa-square-lastfm",
-    $linkedin-color: ".fa-linkedin, .fa-linkedin-in",
-    $mastodon-color: ".fa-mastodon",
-    $pinterest-color: ".fa-pinterest, .fa-pinterest-p, .fa-pinterest-square, .fa-square-pinterest",
     $reddit-color: ".fa-reddit",
     $rss-color: ".fa-rss, .fa-rss-square, .fa-square-rss",
     $signal-color: ".fa-signal-messenger",
-    $soundcloud-color: ".fa-soundcloud",
-    $stackoverflow-color: ".fa-stack-exchange, .fa-stack-overflow",
-    $telegram-color: ".fa-telegram",
-    $tumblr-color: ".fa-tumblr, .fa-tumblr-square, .fa-square-tumblr",
-    $twitter-color: ".fa-twitter, .fa-twitter-square",
-    $x-color: ".fa-x-twitter, .fa-square-x-twitter",
     $vimeo-color: ".fa-vimeo, .fa-vimeo-square, .fa-square-vimeo, .fa-vimeo-v",
-    $vine-color: ".fa-vine",
-    $whatsapp-color: ".fa-whatsapp",
-    $xing-color: ".fa-xing, .fa-xing-square, .fa-square-xing",
     $youtube-color: ".fa-youtube",
-
-    // Avoid "Duplicate key #000000 in map" error
-    $black-color: ".fa-threads, .fa-square-threads, .fa-tiktok",
-  ) {
-    #{$icons} {
-      color: $color;
-    }
-  }
-}
 
 /*
    Navicons
