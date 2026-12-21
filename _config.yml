@@ -49,9 +49,6 @@ author:
   location         : "Scarborough, ON"
   email            : "arya.sharma2421@gmail.com"
   links:
-    - label: "Email"
-      icon: "fas fa-fw fa-square-envelope"
-      url: "mailto:arya.sharma2421@gmail.com"
     - label: "Website"
       icon: "fas fa-fw fa-link"
       url: "https://microbitcoder652.github.io/"
