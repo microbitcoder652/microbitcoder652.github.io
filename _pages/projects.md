@@ -46,9 +46,15 @@ comments: false
     <a href="https://github.com/microbitcoder652/lineageos-15.1-angler-signed-and-build-system" target="_blank">View on GitHub</a>
   </div>
 
-   <div class="github-card">
+  <div class="github-card">
     <img src="{{ '/assets/images/projects/my-rewards-app.png' | relative_url }}" alt="Rewards App Preview">
     <h3>My Rewards App</h3>
     <a href="https://github.com/microbitcoder652/my-rewards-app" target="_blank">View on GitHub</a>
+  </div>
+     
+  <div class="github-card">
+    <img src="{{ '/assets/images/projects/minecraft-server.png' | relative_url }}" alt="Minecraft Server Preview">
+    <h3>My Minecraft Server</h3>
+    <a href="https://github.com/microbitcoder652/minecraft-server" target="_blank">View on GitHub</a>
   </div>
 </div>
