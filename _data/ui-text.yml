@@ -1,4 +1,8 @@
-en_ca:
+# User interface text and labels
+
+# English (default)
+# -----------------
+en: &DEFAULT_EN
   skip_links                 : "Skip links"
   skip_primary_nav           : "Skip to primary navigation"
   skip_content               : "Skip to content"
@@ -46,3 +50,9 @@ en_ca:
   search_algolia_no_results  : "No results"
   results_found              : "Result(s) found"
   back_to_top                : "Back to top"
+en-US:
+  <<: *DEFAULT_EN
+en-CA:
+  <<: *DEFAULT_EN
+en-GB:
+  <<: *DEFAULT_EN

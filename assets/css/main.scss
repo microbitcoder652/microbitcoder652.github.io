@@ -3,5 +3,5 @@
 
 @charset "utf-8";
 
-@import "main-sass/skins/catppuccin_mocha";
-@import "main-sass";
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // main partials

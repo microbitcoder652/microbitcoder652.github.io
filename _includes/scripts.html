@@ -4,6 +4,8 @@
 <script src="{{ '/assets/js/plugins/smooth-scroll.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/plugins/jquery.greedy-navigation.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/plugins/jquery.magnific-popup.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/plugins/jquery.ba-throttle-debounce.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/plugins/jquery.fitvids.js' | relative_url }}"></script>
 
 {% if site.footer_scripts %}
   {% for script in site.footer_scripts %}
@@ -13,6 +15,7 @@
   <script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
 {% endif %}
 
+{% include analytics.html %}
 {% include /comments-providers/scripts.html locale=locale %}
 
 {% if site.after_footer_scripts %}
