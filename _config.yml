@@ -11,14 +11,11 @@ name                     : "Arya Sharma"
 description              : "Welcome to my personal website, built with Jekyll and the Minimal Mistakes theme. This site is a hub for my micro:bit projects, coding experiments, and creative tech adventures."
 url                      : "https://microbitcoder652.github.io"
 repository               : "microbitcoder652/microbitcoder652.github.io"
-teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
-logo                     : # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
-masthead_title           : # overrides the website title displayed in the masthead, use " " for no title
-breadcrumbs              : # true, false (default)
+logo                     : "/favicon/favicon-96x96.png"
+breadcrumbs              : false
 words_per_minute         : 200
 enable_copy_code_button  : true
-copyright                : # "copyright" name, defaults to site.title
-copyright_url            : # "copyright" URL, defaults to site.url
+
 comments:
   provider               : "giscus"
   giscus:
@@ -34,18 +31,11 @@ comments:
     lang                 : "en"
     lazy                 : true
     
-    staticman:
-    branch               : # "master"
-    endpoint             : # "https://{your Staticman v3 API}/v3/entry/github/"
 reCaptcha:
   siteKey                :
   secret                 :
-atom_feed:
-  path                   : # blank (default) uses feed.xml
-  hide                   : # true, false (default)
-# SEO Related
+
 google_site_verification : "MAWwgasCw3Iml0Db8EuyKc6cow_bU-wwvLxVtReG9fU"
-bing_site_verification   : #""
 
 analytics:
   provider               : "cloudflare"
