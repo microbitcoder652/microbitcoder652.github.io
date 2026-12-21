@@ -11,35 +11,38 @@ permissions:
   pages: write
   id-token: write
 
+# If you push twice quickly, cancel the older deploy
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
 jobs:
   build-deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+        uses: actions/checkout@v6
 
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.2"
-          bundler-cache: true
-
-      - name: Install dependencies
-        run: |
-          bundle install
+          ruby-version: "3.4"
+          bundler-cache: true # runs bundle install and caches gems
 
       - name: Build site
-        run: |
-          bundle exec jekyll build
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production # needed for giscus, analytics and verification tags
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ./_site
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
