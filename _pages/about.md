@@ -1,15 +1,15 @@
 ---
 layout: single
 permalink: /about/
-title: "About Me"
+title: "About Me – Coding Projects and Experiments"
 author_profile: true
 comments: false
-excerpt: "About Me: micro:bit projects, web experiments and custom Android ROMs."
+excerpt: "About me, who builds micro:bit games, websites and custom Android ROMs and shares what they learn along the way."
 ---
 
-Hi, I'm Arya! I like building things with code, from micro:bit games
-to websites and custom Android ROMs. This site is where I collect my projects
-and what I'm learning along the way.
+Hi, I'm Arya! This site is where I collect my projects and write down
+what I'm learning, from first micro:bit games to bigger builds like
+custom Android ROMs and this website.
 
 ## What I'm working on
 
@@ -19,12 +19,18 @@ and what I'm learning along the way.
 
 ## Credits
 
+### Theme and tools
+
+- [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) by Michael Rose & iBug (MIT license)
+- [Catppuccin](https://catppuccin.com/) Mocha color palette
+- [giscus](https://giscus.app/) for comments
+- [Jekyll](https://jekyllrb.com/)
+- [jQuery](https://jquery.com/)
+
 ### Icons
 
 - [Font Awesome](https://fontawesome.com/)
 
 ### Other
 
-- [Jekyll](https://jekyllrb.com/)
-- [jQuery](https://jquery.com/)
 - Greedy Navigation: [lukejacksonn](https://codepen.io/lukejacksonn/pen/PwmwWV)
